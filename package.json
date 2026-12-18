@@ -1,0 +1,9 @@
+{
+  "name": "scribeafrica-analysis",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/test-analysis.mjs && node scripts/test-paper-rq1.mjs",
+    "paper:numbers": "bash scripts/paper-numbers.sh data generated"
+  }
+}
